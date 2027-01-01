@@ -54,7 +54,7 @@ AI short videos, built with Next.js.
 
 ## Rolling stock
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | Java · TypeScript |
 | **Backend** | Spring Boot · Spring AI · Spring Cloud · Spring Security |
