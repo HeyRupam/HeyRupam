@@ -10,7 +10,7 @@
 I build full-stack apps, mostly Java and Spring on the back end and TypeScript on the front, and lately I've been wiring AI into them.
 
 <div align="center">
-  <img src="assets/departures.svg" width="640" alt="Departures: AskRepo, AI Fitness Tracker, Email Writer, Short Video Generator">
+  <img src="assets/departures.svg" width="640" alt="Departures: AskRepo, AI Fitness Tracker, Email Writer">
 </div>
 
 ## Ride the lines
@@ -47,10 +47,6 @@ Writes email replies in the tone you choose, from a web app or an AI Reply butto
     <img src="assets/email-light.svg" width="640" alt="Email Writer: Open mail → Click → Generate → Draft">
   </picture></a>
 </div>
-
-### [Short Video Generator](https://github.com/HeyRupam/ai-short-video-generator)
-
-AI short videos, built with Next.js.
 
 ## Rolling stock
 
